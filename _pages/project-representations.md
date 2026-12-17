@@ -29,6 +29,6 @@ The experiments are in molecular modeling. The broader research interest is how 
 
 **SIGMA: Semantic Identifier Grouping for Molecular Autoregression**
 X. Wang, F. Dou, J. Bi, M. Song.
-Submitted to AAAI 2027.
+Accepted to ICLR 2027.
 
 [arXiv](https://arxiv.org/abs/2603.25062) · [All publications](/publications/)
