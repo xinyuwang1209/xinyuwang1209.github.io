@@ -55,3 +55,7 @@ article{grid-template-columns:1fr;gap:6px}h3 time{float:none;display:block}
 }
 @media(prefers-color-scheme:dark){:root{--bg:#191c21;--ink:#eeeae4;--sub:#b5bec8;--blue:#88bdf8;--line:#363b40;--gold:#ffe4a4;--cream:#352d1b;--border:#675839}small{background:#233953;color:#afd3ff}}
 @media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+#bio strong, #research strong { color: #153f76; font-weight: 700; }
+@media (prefers-color-scheme: dark) {
+  #bio strong, #research strong { color: #aacdff; }
+}
