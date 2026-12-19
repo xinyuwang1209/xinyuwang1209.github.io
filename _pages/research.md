@@ -9,7 +9,7 @@ My work spans representation learning, foundation-model adaptation, language age
 
 ## Two complementary kinds of work
 
-As a **Graduate Research Assistant** in UConn’s Laboratory of Machine Learning and Health Informatics, I develop and evaluate learning methods for language agents, model merging, and structured generation. My research connects questions about representations and decision-making to concrete modeling problems.
+I worked as an **Undergraduate Researcher** in UConn’s Laboratory of Machine Learning and Health Informatics from May 2017 to May 2019. I began working as a **Graduate Research Assistant** in September 2019. In this role, I develop and evaluate learning methods for language agents, model merging, and structured generation. My research connects questions about representations and decision-making to concrete modeling problems.
 
 As a **Machine Learning Systems Engineer (Graduate Technician)** with UConn’s Outage Prediction Model, I work on the engineering around operational forecasting workflows: data preparation, model execution, automated delivery, performance tuning, and recovery when inputs or jobs fail.
 

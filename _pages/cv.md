@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my current resume](/files/Xinyu-Wang-Resume-2026.pdf){: .btn .btn--primary}
+[Download my current resume](/assets/home/Resume.pdf){: .btn .btn--primary}
 
 ## Summary
 
@@ -23,7 +23,8 @@ I am a Ph.D. candidate in Computer Science and Engineering at the University of 
 
 ## Experience
 
-* Graduate Research Assistant, Laboratory of Machine Learning and Health Informatics, May 2017 - Present.
+* Graduate Research Assistant, Laboratory of Machine Learning and Health Informatics, Sep 2019 - Present.
+* Undergraduate Researcher, Laboratory of Machine Learning and Health Informatics, May 2017 - May 2019.
 
 ## Skills
 
